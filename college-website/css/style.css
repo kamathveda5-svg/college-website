@@ -1,0 +1,274 @@
+/* =========================
+   BASE
+========================= */
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+header {
+    background: #002147;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVBAR */
+nav {
+    background: #004080;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* =========================
+   HERO (HOME IMAGE FIXED)
+========================= */
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('../images/college.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 120px;
+}
+
+.overlay {
+    color: white;
+    text-align: center;
+    max-width: 800px;
+    padding: 20px;
+    animation: fadeUp 1.5s ease;
+}
+
+.main-title {
+    font-size: 42px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   SECTION
+========================= */
+
+section {
+    padding: 30px;
+}
+
+h2 {
+    text-align: center;
+    color: #002147;
+    margin-top: 30px;
+}
+
+/* =========================
+   ABOUT PAGE (FIXED ONLY HERE)
+========================= */
+
+section ul {
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.8;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section ul li {
+    margin: 10px 0;
+}
+
+/* =========================
+   CARDS (HOME / ADMISSIONS / ETC)
+========================= */
+
+.card {
+    background: white;
+    margin: 15px auto;
+    width: 80%;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    background: #e6f0ff;
+    transform: scale(1.03);
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+    background: linear-gradient(45deg, #004080, #0066cc);
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    display: block;
+    margin: 20px auto;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* =========================
+   FACULTY ONLY (NO IMPACT ON ABOUT)
+========================= */
+
+.faculty section h3 {
+    background: white;
+    width: 70%;
+    margin: 20px auto 0;
+    padding: 15px;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.faculty section h3::after {
+    content: "▼";
+    position: absolute;
+    right: 20px;
+}
+
+.faculty section ul {
+    width: 70%;
+    margin: auto;
+    padding: 0;
+    background: white;
+    border-radius: 0 0 12px 12px;
+    overflow: hidden;
+    max-height: 0;
+    transition: 0.5s;
+}
+
+.faculty section ul.show {
+    padding: 15px;
+    max-height: 500px;
+}
+
+/* =========================
+   EVENTS
+========================= */
+
+.event-box {
+    width: 70%;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-left: 5px solid #004080;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   FORM
+========================= */
+
+form {
+    width: 300px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.08);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #002147;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .card,
+    .event-box,
+    .faculty section h3,
+    .faculty section ul {
+        width: 90%;
+    }
+
+    .hero {
+        height: auto;
+        padding: 50px 10px;
+    }
+
+    .main-title {
+        font-size: 26px;
+    }
+}

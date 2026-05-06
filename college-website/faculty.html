@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty - Poornaprajna College</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <script>
+        function toggleSection(id, element) {
+            const list = document.getElementById(id);
+            list.classList.toggle("show");
+            element.classList.toggle("active");
+        }
+    </script>
+</head>
+<body>
+
+<header>
+    <h1>POORNAPRAJNA COLLEGE, UDUPI</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="courses.html">Courses</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="faculty.html">Faculty</a>
+    <a href="facilities.html">Facilities</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="events.html">Events</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<section>
+    <h2>Our Faculty</h2>
+
+    <!-- Principal -->
+    <h3 onclick="toggleSection('p', this)">🎓 Principal</h3>
+    <ul id="p" class="show">
+        <li>Dr. Ramu L.</li>
+    </ul>
+
+    <!-- English -->
+    <h3 onclick="toggleSection('eng', this)">📘 Department of English</h3>
+    <ul id="eng">
+        <li>Dr. Sandeep Kumar Satyamurti (HOD)</li>
+        <li>Mrs. Harinakshi Shetty</li>
+        <li>Ms. Namrata Achar</li>
+        <li>Mrs. Swathi P K</li>
+        <li>Mrs. Geetha</li>
+    </ul>
+
+    <!-- Kannada -->
+    <h3 onclick="toggleSection('kan', this)">📗 Department of Kannada</h3>
+    <ul id="kan">
+        <li>Dr. Manjunatha Karaba (HOD)</li>
+        <li>Dr. Nagaraja G.P.</li>
+        <li>Dr. Sathish</li>
+        <li>Dr. Shivakumar Alagodu</li>
+    </ul>
+
+    <!-- Physics -->
+    <h3 onclick="toggleSection('phy', this)">🔬 Department of Physics</h3>
+    <ul id="phy">
+        <li>Mrs. Prathibha C. Acharya (HOD)</li>
+        <li>Dr. B. Lakshmeesha Rao</li>
+        <li>Dr. Ramu L.</li>
+        <li>Dr. Nishkala K R</li>
+    </ul>
+
+    <!-- Chemistry -->
+    <h3 onclick="toggleSection('chem', this)">⚗️ Department of Chemistry</h3>
+    <ul id="chem">
+        <li>Dr. Mahesh Bhat (HOD)</li>
+        <li>Mrs. Suparna</li>
+        <li>Dr. Rangaswamy J.</li>
+    </ul>
+
+    <!-- Maths -->
+    <h3 onclick="toggleSection('math', this)">📐 Department of Mathematics</h3>
+    <ul id="math">
+        <li>Mrs. Geethanjali L.S. (HOD)</li>
+        <li>Ms. Sreenayana</li>
+        <li>Ms. Anusha</li>
+        <li>Ms. Vaishnavi Bhat</li>
+    </ul>
+
+    <!-- CS -->
+    <h3 onclick="toggleSection('cs', this)">💻 Department of Computer Science</h3>
+    <ul id="cs">
+        <li>Mr. Srikantha M. (HOD)</li>
+        <li>Mrs. Snehalatha G. Shettigar</li>
+        <li>Mrs. Archana Karanth</li>
+        <li>Mrs. G. Rohini</li>
+        <li>Ms. Ashwini Bhat</li>
+    </ul>
+
+    <!-- Commerce -->
+    <h3 onclick="toggleSection('com', this)">📊 Commerce & Management</h3>
+    <ul id="com">
+        <li>Mr. Shivakumar P.T. (HOD)</li>
+        <li>Mrs. Prathibha S. Bhat</li>
+        <li>Mrs. Mallika N.</li>
+        <li>Mrs. Apoorva Osta</li>
+        <li>Mrs. Dhanyashree</li>
+    </ul>
+
+    <!-- Physical -->
+    <h3 onclick="toggleSection('pe', this)">🏃 Physical Education</h3>
+    <ul id="pe">
+        <li>Mr. Sukumar (Director)</li>
+    </ul>
+
+    <!-- Library -->
+    <h3 onclick="toggleSection('lib', this)">📚 Library</h3>
+    <ul id="lib">
+        <li>Dr. Vinay Kumar D. (Librarian)</li>
+    </ul>
+
+    <!-- Office -->
+    <h3 onclick="toggleSection('off', this)">🏢 Office Staff</h3>
+    <ul id="off">
+        <li>Superintendent: Mr. Balachandra Samaga B</li>
+        <li>First Division Clerk: Mrs. Pavana S.</li>
+        <li>Second Division Clerks: Mrs. Gulabi, Mr. Ramesh C., Mrs. Sumana K.</li>
+        <li>Lab Assistants: Mrs. Vidya Ravi Prasad, Ms. Shriraksha Acharya</li>
+    </ul>
+
+</section>
+
+<footer>
+    <p>© 2026 Poornaprajna College</p>
+</footer>
+
+</body>
+</html>
